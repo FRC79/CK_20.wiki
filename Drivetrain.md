@@ -24,6 +24,10 @@ Returns a 1 normalized angle from the raw *AHRS* angle data
 
 Reset the gyro raw data to 0 (zero)
 
+<a name="getPID" href="#getpid">#</a> public double <b>getpid</b>() [<>](https://github.com/FRC79/CK_20/blob/master/src/org/usfirst/frc/team79/robot/subsystems/DriveTrain.java "Source")
+
+Returns a normalized 
+
 <a name="template" href="#template">#</a> public void <b></b>() [<>](https://github.com/FRC79/CK_20/blob/master/src/org/usfirst/frc/team79/robot/subsystems/DriveTrain.java "Source")
 
 Template full method description
