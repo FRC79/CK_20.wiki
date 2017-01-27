@@ -1,14 +1,22 @@
-Link to intake system:
-https://github.com/FRC79/CK_20/pull/19/files
+The [Intake](https://github.com/FRC79/CK_20/blob/master/src/org/usfirst/frc/team79/robot/subsystems/Intake.java) subsystem does...
 
-Details on intake system changes:
 
-Start intake: Starts intake
+#Methods
+* *Intake*.[templateMethod](#templatemethod) - Short description...
 
-Stop intake: Stops intake
+# Usage
+<a name="templatemethod" href="#templatemethod">#</a> public void <b>templateMethod</b>() [<>](https://github.com/FRC79/CK_20/blob/master/src/org/usfirst/frc/team79/robot/subsystems/Intake.java "Source")
 
+Detailed description of the method...
+
+# Dependencies
 Robot Map: Added intake motor
 
 robot: added intake to iterative robot
 
 command base: added system intake to command base
+
+*Include any dependencies here. This will include things such as required changes to other files, e.g. RobotMap, robot, CommandBase, etc.*
+
+# Known Issues
+Describe known issues/workarounds with the subsystem.
